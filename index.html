@@ -1,0 +1,91 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A player guide to the Tempest calibration in Federation 2: the storm lodestone, the five worlds, masts and plates, the wheels and the three endings, without giving away the answers."><title>Tempest: Calibrating the Storm</title><style>
+:root{color-scheme:light;--ink:#202d39;--muted:#526271;--paper:#fffdfa;--accent:#1e6470;--line:#d9dedc;--gold:#765100;--red:#842b21}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1.5rem}body{margin:0;background:#edf0ed;color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:#155c6d;text-underline-offset:3px}a:hover{color:#0c3c48}a:focus-visible,summary:focus-visible{outline:3px solid #c07820;outline-offset:4px}header{background:#152f39;color:#fff7e3;padding:3rem max(5vw,1.25rem) 2.8rem;border-top:6px solid #d4a65a}header .inner{max-width:1190px;margin:auto}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:.72rem;color:#e3c58f;font-weight:700}h1{font:700 clamp(2rem,4vw,3.2rem)/1.16 Georgia,serif;max-width:820px;margin:.6rem 0 .8rem}header p{max-width:780px;color:#d9e7e8;margin:.6rem 0}.edition{font-size:.8rem}.layout{max-width:1280px;margin:auto;display:grid;grid-template-columns:238px minmax(0,1fr);gap:2rem;padding:2.2rem 2rem 4rem}nav{position:sticky;top:1rem;align-self:start;max-height:calc(100vh - 2rem);overflow:auto;font-size:.85rem}nav strong{display:block;margin:0 0 .7rem;font-size:.75rem;text-transform:uppercase;letter-spacing:.1em}nav ol{list-style:none;padding:0;margin:0}nav li{margin:0 0 .6rem}nav a{display:block;text-decoration:none;padding:.3rem .15rem}nav .extras{margin-top:1rem;padding-top:1rem;border-top:1px solid var(--line)}main{min-width:0;background:var(--paper);border:1px solid var(--line);border-radius:4px;padding:1rem 2.4rem 2.4rem;box-shadow:0 7px 30px #213c4510}section{padding:1.3rem 0 1.5rem;border-bottom:1px solid var(--line);scroll-margin-top:1rem}section:last-of-type{border-bottom:0}h2{font:700 clamp(1.45rem,2.4vw,1.8rem)/1.25 Georgia,serif;color:#193e47;margin:.7rem 0 1rem}h3{font-size:1rem;color:#304b55;margin:1.8rem 0 .45rem}p{margin:.8rem 0}ul,ol{padding-left:1.45rem}li{padding-left:.15rem;margin:.55rem 0}code{font:500 .88em/1.5 Consolas,"Courier New",monospace;color:#0e596b;background:#edf4f3;padding:.12rem .28rem;border-radius:3px;overflow-wrap:anywhere}pre{margin:.6rem 0 0;white-space:pre-wrap;overflow-wrap:anywhere;tab-size:2;background:#132b33;color:#ccecf0;border-radius:4px;padding:1rem 1.2rem;font:500 .9rem/1.75 Consolas,"Courier New",monospace}pre code{color:inherit;background:none;padding:0}.command-title{font-size:.82rem;font-weight:700;margin-top:1.2rem}.note{padding:.8rem 1.1rem;margin:1.3rem 0;border-left:4px solid #418084;background:#edf5f2}.note p{margin:.35rem 0}.note strong{color:#264b4e}.note.warning{border-color:#b55b32;background:#fff2e8}.note.warning strong{color:var(--red)}.note.contact{background:#163b47;color:white;border-color:#d7ad57}.note.contact strong{color:#ffe1a0}.note.contact a{color:#fff0bd;font-weight:700}.table-wrap{max-width:100%;margin:1.2rem 0;overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.88rem;line-height:1.6}th,td{text-align:left;vertical-align:top;border-bottom:1px solid var(--line);padding:.8rem .7rem}th{background:#eaf0ec;color:#253e46;font-size:.78rem;letter-spacing:.03em}td:first-child{font-weight:600;min-width:120px}tr:nth-child(even) td{background:#f7f8f3}td code{white-space:normal}details{border:1px solid var(--line);border-radius:4px;margin:1rem 0;background:#f7f8f4}summary{cursor:pointer;padding:.8rem 1rem;font-weight:650;color:#224f5a}details>p{padding:0 1rem .4rem}figure{margin:0;padding:1rem}figure img{display:block;width:100%;height:auto;max-width:700px;margin:auto;border-radius:3px}figcaption{color:var(--muted);font-size:.78rem;margin:.8rem auto 0;max-width:700px}footer{font-size:.8rem;color:var(--muted);border-top:1px solid var(--line);padding-top:1.5rem;margin-top:1.5rem}.skip{position:absolute;left:-9999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem;z-index:2}.hint-intro{border-left:4px solid #b55b32;padding-left:1rem}.hint-level{font-size:.72rem;text-transform:uppercase;letter-spacing:.08em;color:#6d5534;margin-right:.5rem}
+@media(max-width:900px){.layout{grid-template-columns:minmax(0,1fr);gap:1rem;padding:1rem}nav{position:static;max-height:none}nav ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.25rem 1rem}nav li{margin:0}nav .extras{display:flex;gap:1rem;flex-wrap:wrap}main{padding:1rem 1.25rem 2rem}}
+@media(max-width:520px){body{font-size:16px}header{padding:1.7rem 1.2rem}nav ol{grid-template-columns:minmax(0,1fr)}main{padding:.7rem .9rem 1.5rem}.layout{padding:.7rem}th,td{padding:.65rem .5rem}table{font-size:.8rem}td:first-child{min-width:100px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:white;font-size:10.5pt;color:#111}header{background:white;color:#111;border-top:2px solid #555;padding:0 0 1rem}header p,.eyebrow{color:#333}.layout{display:block;padding:0;max-width:none}nav,.skip,.extras,.figure-toggle{display:none}main{border:0;box-shadow:none;padding:0}section{padding:.5rem 0;break-inside:auto}h2,h3,summary{break-after:avoid}pre,.note,tr{break-inside:avoid}pre{background:#f0f0f0;color:#111}code{color:#111;background:#f2f2f2}.note.contact{color:#111;background:#f0f0f0}.note.contact strong,.note.contact a{color:#111}a{color:#111}details{display:block}details:not([open])>p{display:block!important}footer{font-size:9pt}@page{margin:16mm}}
+</style></head><body><a class="skip" href="#main">Skip to guide</a><header><div class="inner"><div class="eyebrow">Serenity · Tempest · The World Stabiliser</div><h1>Tempest: Calibrating the Storm</h1><p>A guide to the Tempest calibration, the puzzle that takes you across Serenity to settle the storm, without giving away the answers.</p><p>Five echoes of the storm scatter to five worlds, and every calibration sends them somewhere new. Find them, read them, set the stabiliser’s five wheels, and choose how Tempest should be settled.</p><p class="edition">Updated 5 December 2026 · Tempest calibration edition</p></div></header><div class="layout"><nav aria-label="Contents"><strong>In this guide</strong><ol><li><a href="#start">1. Getting started</a></li><li><a href="#lodestone">2. The storm lodestone</a></li><li><a href="#riddles">3. Finding the five worlds</a></li><li><a href="#readings">4. Masts and plates</a></li><li><a href="#wheels">5. Setting the wheels</a></li><li><a href="#endings">6. Three endings</a></li><li><a href="#after">7. Afterwards</a></li><li><a href="#commands">8. Command reference</a></li><li><a href="#stuck">9. If you’re stuck</a></li></ol><div class="extras"><a href="Tempest-Players-Guide.txt">Plain-text edition</a><a href="https://ralphcma.github.io/neveldam-guide/">Neveldam guide</a></div></nav><main id="main">
+
+<section id="start"><h2>1. Getting started</h2>
+<ol><li>Travel to <strong>Tempest</strong> in the Serenity system. You arrive at the <strong>Tempest Stormport</strong>.</li><li>Go <code>SOUTH</code> to the <strong>World Stabiliser</strong>, a circular machine with five selector wheels: prism, compass, lens, resonator and epoch.</li><li>Type <code>BEGIN CALIBRATION</code>. A shard of the storm, the <strong>storm lodestone</strong>, drops into your hand, and five echoes scatter across Serenity, each to a different world.</li><li>Type <code>READ CALIBRATION</code>. It gives a riddle for each wheel, saying where its echo has settled. The calibration record is part of the stabiliser, so <strong>note the five riddles before you leave</strong>.</li></ol>
+<aside class="note"><p><strong>Every calibration is your own.</strong> Each run deals the echoes to five of twelve worlds, with fresh settings, and other players’ runs are dealt separately. Someone else’s answers, or your own from a previous run, won’t fit yours.</p></aside>
+</section>
+
+<section id="lodestone"><h2>2. The storm lodestone</h2>
+<ul><li>The relay masts only answer while you carry the lodestone.</li><li>While you carry it, <strong>no teleporter will take you</strong>. Plan to fly between worlds.</li><li>The stabiliser and its two side rooms are shielded: no one can teleport in or out. Land at the stormport and walk south.</li><li><code>READ LODESTONE</code> hums and grows warm on a world holding one of your echoes, and lies cold elsewhere. On Tempest it tugs towards the stabiliser.</li><li>Lost it? <code>CLAIM LODESTONE</code> at the stabiliser gives you another while your calibration is open.</li><li>The lodestone is taken back when you settle the storm.</li></ul>
+</section>
+
+<section id="riddles"><h2>3. Finding the five worlds</h2>
+<p>Each riddle describes something one Serenity world is known for: its landmarks, its trades, its history. Twelve worlds can receive an echo. Five of them hold yours; the other seven hold nothing for this run.</p>
+<p>When you think you’ve found the right world, <code>READ LODESTONE</code>. A hum means you’re in the right place. A mast and plate give their readings in full when you read them, so note those too.</p>
+</section>
+
+<section id="readings"><h2>4. Masts and plates</h2>
+<p>Each of the twelve worlds has a <strong>storm relay mast</strong> and a <strong>correction plate</strong>. Room descriptions tell you when you’re standing at either one.</p>
+<ul><li><code>READ MAST</code> gives your wheel’s raw reading. It answers only while you carry the lodestone, and only on a world holding one of your echoes. Anywhere else you’ll hear static.</li><li><code>READ PLATE</code> gives that world’s correction for your wheel. Every world’s instruments are a little off, so the same setting reads differently on each one.</li><li>Both are copied into your calibration record. Back at the stabiliser, <code>READ CALIBRATION</code> shows every riddle, reading, correction and setting so far.</li></ul>
+<p>The plate tells you exactly how to correct the reading and which detent the result means. As an illustration (your numbers will differ): a needle reading 6 divisions, on a world whose datum is 3 divisions, leaves 3, and the plate tells you which detent 3 divisions means.</p>
+<aside class="note warning"><p>A reading only makes sense with the plate <em>from the same world</em>. Mixing one world’s reading with another world’s correction gives a wrong setting.</p></aside>
+</section>
+
+<section id="wheels"><h2>5. Setting the wheels</h2>
+<div class="table-wrap"><table><thead><tr><th>Wheel</th><th>Detents</th></tr></thead><tbody>
+<tr><td>PRISM</td><td>REED, SHELL, WHEEL, STAR</td></tr>
+<tr><td>COMPASS</td><td>EBB, FLOOD, SLACK, SURGE</td></tr>
+<tr><td>LENS</td><td>NORTH, EAST, SOUTH, WEST</td></tr>
+<tr><td>RESONATOR</td><td>LOW, MIDDLE, HIGH, OPEN</td></tr>
+<tr><td>EPOCH</td><td>DAWN, NOON, DUSK, NIGHT</td></tr>
+</tbody></table></div>
+<ol><li>Back at the stabiliser, <code>TURN &lt;wheel&gt; &lt;detent&gt;</code> for each wheel, for example <code>TURN LENS WEST</code>. You can turn a wheel again to change it.</li><li><code>USE WORLD STABILIZER</code>. If any echo is still missing a reading or a correction, it refuses and <code>READ CALIBRATION</code> shows which.</li><li>When everything is recorded and set, the stabiliser asks how the world should be settled.</li></ol>
+</section>
+
+<section id="endings"><h2>6. Three endings</h2>
+<p>Choose with <code>ATTUNE CALM</code>, <code>ATTUNE HARNESS</code> or <code>ATTUNE OPEN</code>.</p>
+<div class="table-wrap"><table><thead><tr><th>If your wheels are…</th><th>What happens</th></tr></thead><tbody>
+<tr><td>All five right</td><td>Alignment accepted: Tempest is settled the way you chose, and you step out onto the restored shore.</td></tr>
+<tr><td>One wrong</td><td>A <strong>backlash</strong> throws you somewhere else on Tempest. Your readings are kept, so find the wrong wheel and try again.</td></tr>
+<tr><td>Two or more wrong</td><td>The echoes fail to converge and the stabiliser winds down harmlessly. Check your readings and corrections.</td></tr>
+</tbody></table></div>
+<ul><li><strong>The Calm Shore</strong>: the storm stops and sunlight returns.</li><li><strong>The Harnessed Storm</strong>: the storm is tamed to power Serenity. The first time, you also receive a <em>bottled spark</em>.</li><li><strong>The Open Gate</strong>: an arch of light steadies offshore. The first time, you also receive a <em>gate-glass</em>.</li></ul>
+<p>Your first restoration, by any ending, also earns <em>Tempest’s Revenge insignia</em>.</p>
+</section>
+
+<section id="after"><h2>7. Afterwards</h2>
+<ul><li><code>READ REGISTER</code> at the stabiliser lists the endings you’ve reached. Each one needs its own calibration, so all three take three runs.</li><li><code>USE SHORE</code> at the stabiliser takes you back to the restored shore, as it looks after your latest ending, where Hanne the shore settler has something to say.</li><li><code>BEGIN CALIBRATION</code> starts a new run with new worlds and new settings.</li></ul>
+<aside class="note"><p><strong>Played an earlier Tempest?</strong> The old fixed stations have gone. Your earlier restoration still counts: the shore stays open to you, and you won’t receive a second insignia. An unfinished run from the old version has been cleared.</p></aside>
+</section>
+
+<section id="commands"><h2>8. Command reference</h2>
+<div class="table-wrap"><table><thead><tr><th>Command</th><th>What it does</th></tr></thead><tbody>
+<tr><td><code>BEGIN CALIBRATION</code></td><td>At the stabiliser: starts a run and gives you the lodestone</td></tr>
+<tr><td><code>READ CALIBRATION</code></td><td>At the stabiliser: riddles, readings, corrections and settings so far</td></tr>
+<tr><td><code>READ LODESTONE</code></td><td>Does this world hold one of your echoes?</td></tr>
+<tr><td><code>CLAIM LODESTONE</code></td><td>At the stabiliser: replaces a lost lodestone</td></tr>
+<tr><td><code>READ MAST</code></td><td>At a relay mast, with the lodestone: your wheel’s reading</td></tr>
+<tr><td><code>READ PLATE</code></td><td>At a correction plate: that world’s correction</td></tr>
+<tr><td><code>TURN &lt;wheel&gt; &lt;detent&gt;</code></td><td>Sets a wheel, e.g. <code>TURN PRISM STAR</code></td></tr>
+<tr><td><code>READ &lt;wheel&gt;</code></td><td>At the stabiliser: a wheel’s detents and its current setting</td></tr>
+<tr><td><code>USE WORLD STABILIZER</code></td><td>Checks your record and asks for the attunement</td></tr>
+<tr><td><code>ATTUNE CALM</code> / <code>HARNESS</code> / <code>OPEN</code></td><td>Settles the storm your way</td></tr>
+<tr><td><code>READ REGISTER</code></td><td>At the stabiliser: the endings you’ve reached</td></tr>
+<tr><td><code>USE SHORE</code></td><td>At the stabiliser: back to the restored shore</td></tr>
+<tr><td><code>RESET CALIBRATION</code></td><td>Discards your run and deals a new one: <code>CONFIRM CALIBRATION</code> to go ahead, <code>CANCEL CALIBRATION</code> to keep it</td></tr>
+</tbody></table></div>
+</section>
+
+<section id="stuck"><h2>9. If you’re stuck</h2>
+<h3>A teleporter won’t take you</h3>
+<p>You’re carrying the lodestone, or standing in the shielded stabiliser rooms. Fly instead, or walk out to the stormport.</p>
+<h3>The mast only gives static</h3>
+<p>None of your echoes is on this world. <code>READ LODESTONE</code> confirms it. If you didn’t note the riddles, <code>READ CALIBRATION</code> at the stabiliser repeats them.</p>
+<h3>The mast says it needs a lodestone</h3>
+<p>You’ve dropped or lost it. <code>CLAIM LODESTONE</code> at the stabiliser.</p>
+<h3>The stabiliser refuses to engage</h3>
+<p>An echo is missing its reading or its correction, or a wheel isn’t set. <code>READ CALIBRATION</code> shows which.</p>
+<h3>You keep getting a backlash</h3>
+<p>Exactly one wheel is wrong. Check each correction came from the same world as its reading, and that you applied it the way the plate says.</p>
+<aside class="note contact"><p><strong>Something not working?</strong> Email <a href="mailto:NeveldamPuzzle@gmail.com">NeveldamPuzzle@gmail.com</a> with the room you’re in, the command you typed and what happened. Please leave out passwords and other login details, and keep answers out of public channels.</p></aside>
+</section>
+
+<footer>Updated 5 December 2026 for the Tempest calibration. Every run is dealt afresh, so this guide names no worlds or settings. If a command or response differs on the server you’re playing, include it when you report the issue.</footer>
+</main></div></body></html>

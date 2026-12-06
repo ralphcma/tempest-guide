@@ -1,0 +1,160 @@
+TEMPEST: CALIBRATING THE STORM
+==============================
+
+A guide to the Tempest calibration in Serenity, without giving away the answers.
+Updated 5 December 2026. Web edition: https://ralphcma.github.io/tempest-guide/
+
+1. GETTING STARTED
+==================
+
+  1. Travel to Tempest in the Serenity system. You arrive at the Tempest Stormport.
+
+  2. Go SOUTH to the World Stabiliser, a circular machine with five selector wheels: prism, compass, lens, resonator and epoch.
+
+  3. Type BEGIN CALIBRATION. A shard of the storm, the storm lodestone, drops into your hand, and five echoes scatter across Serenity, each to a different world.
+
+  4. Type READ CALIBRATION. It gives a riddle for each wheel, saying where its echo has settled. The calibration record is part of the stabiliser, so note the five riddles before you leave.
+
+Every calibration is your own. Each run deals the echoes to five of twelve worlds, with fresh settings, and other players' runs are dealt separately. Someone else's answers, or your own from a previous run, won't fit yours.
+
+2. THE STORM LODESTONE
+======================
+
+  * The relay masts only answer while you carry the lodestone.
+
+  * While you carry it, no teleporter will take you. Plan to fly between worlds.
+
+  * The stabiliser and its two side rooms are shielded: no one can teleport in or out. Land at the stormport and walk south.
+
+  * READ LODESTONE hums and grows warm on a world holding one of your echoes, and lies cold elsewhere. On Tempest it tugs towards the stabiliser.
+
+  * Lost it? CLAIM LODESTONE at the stabiliser gives you another while your calibration is open.
+
+  * The lodestone is taken back when you settle the storm.
+
+3. FINDING THE FIVE WORLDS
+==========================
+
+Each riddle describes something one Serenity world is known for: its landmarks, its trades, its history. Twelve worlds can receive an echo. Five of them hold yours; the other seven hold nothing for this run.
+
+When you think you've found the right world, READ LODESTONE. A hum means you're in the right place. A mast and plate give their readings in full when you read them, so note those too.
+
+4. MASTS AND PLATES
+===================
+
+Each of the twelve worlds has a storm relay mast and a correction plate. Room descriptions tell you when you're standing at either one.
+
+  * READ MAST gives your wheel's raw reading. It answers only while you carry the lodestone, and only on a world holding one of your echoes. Anywhere else you'll hear static.
+
+  * READ PLATE gives that world's correction for your wheel. Every world's instruments are a little off, so the same setting reads differently on each one.
+
+  * Both are copied into your calibration record. Back at the stabiliser, READ CALIBRATION shows every riddle, reading, correction and setting so far.
+
+The plate tells you exactly how to correct the reading and which detent the result means. As an illustration (your numbers will differ): a needle reading 6 divisions, on a world whose datum is 3 divisions, leaves 3, and the plate tells you which detent 3 divisions means.
+
+A reading only makes sense with the plate from the same world. Mixing one world's reading with another world's correction gives a wrong setting.
+
+5. SETTING THE WHEELS
+=====================
+
+  PRISM - REED, SHELL, WHEEL, STAR
+
+  COMPASS - EBB, FLOOD, SLACK, SURGE
+
+  LENS - NORTH, EAST, SOUTH, WEST
+
+  RESONATOR - LOW, MIDDLE, HIGH, OPEN
+
+  EPOCH - DAWN, NOON, DUSK, NIGHT
+
+  1. Back at the stabiliser, TURN <wheel> <detent> for each wheel, for example TURN LENS WEST. You can turn a wheel again to change it.
+
+  2. USE WORLD STABILIZER. If any echo is still missing a reading or a correction, it refuses and READ CALIBRATION shows which.
+
+  3. When everything is recorded and set, the stabiliser asks how the world should be settled.
+
+6. THREE ENDINGS
+================
+
+Choose with ATTUNE CALM, ATTUNE HARNESS or ATTUNE OPEN.
+
+  All five right - Alignment accepted: Tempest is settled the way you chose, and you step out onto the restored shore.
+
+  One wrong - A backlash throws you somewhere else on Tempest. Your readings are kept, so find the wrong wheel and try again.
+
+  Two or more wrong - The echoes fail to converge and the stabiliser winds down harmlessly. Check your readings and corrections.
+
+  * The Calm Shore: the storm stops and sunlight returns.
+
+  * The Harnessed Storm: the storm is tamed to power Serenity. The first time, you also receive a bottled spark.
+
+  * The Open Gate: an arch of light steadies offshore. The first time, you also receive a gate-glass.
+
+Your first restoration, by any ending, also earns Tempest's Revenge insignia.
+
+7. AFTERWARDS
+=============
+
+  * READ REGISTER at the stabiliser lists the endings you've reached. Each one needs its own calibration, so all three take three runs.
+
+  * USE SHORE at the stabiliser takes you back to the restored shore, as it looks after your latest ending, where Hanne the shore settler has something to say.
+
+  * BEGIN CALIBRATION starts a new run with new worlds and new settings.
+
+Played an earlier Tempest? The old fixed stations have gone. Your earlier restoration still counts: the shore stays open to you, and you won't receive a second insignia. An unfinished run from the old version has been cleared.
+
+8. COMMAND REFERENCE
+====================
+
+  BEGIN CALIBRATION - At the stabiliser: starts a run and gives you the lodestone
+
+  READ CALIBRATION - At the stabiliser: riddles, readings, corrections and settings so far
+
+  READ LODESTONE - Does this world hold one of your echoes?
+
+  CLAIM LODESTONE - At the stabiliser: replaces a lost lodestone
+
+  READ MAST - At a relay mast, with the lodestone: your wheel's reading
+
+  READ PLATE - At a correction plate: that world's correction
+
+  TURN <wheel> <detent> - Sets a wheel, e.g. TURN PRISM STAR
+
+  READ <wheel> - At the stabiliser: a wheel's detents and its current setting
+
+  USE WORLD STABILIZER - Checks your record and asks for the attunement
+
+  ATTUNE CALM / HARNESS / OPEN - Settles the storm your way
+
+  READ REGISTER - At the stabiliser: the endings you've reached
+
+  USE SHORE - At the stabiliser: back to the restored shore
+
+  RESET CALIBRATION - Discards your run and deals a new one: CONFIRM CALIBRATION to go ahead, CANCEL CALIBRATION to keep it
+
+9. IF YOU'RE STUCK
+==================
+
+A teleporter won't take you
+
+You're carrying the lodestone, or standing in the shielded stabiliser rooms. Fly instead, or walk out to the stormport.
+
+The mast only gives static
+
+None of your echoes is on this world. READ LODESTONE confirms it. If you didn't note the riddles, READ CALIBRATION at the stabiliser repeats them.
+
+The mast says it needs a lodestone
+
+You've dropped or lost it. CLAIM LODESTONE at the stabiliser.
+
+The stabiliser refuses to engage
+
+An echo is missing its reading or its correction, or a wheel isn't set. READ CALIBRATION shows which.
+
+You keep getting a backlash
+
+Exactly one wheel is wrong. Check each correction came from the same world as its reading, and that you applied it the way the plate says.
+
+Something not working? Email NeveldamPuzzle@gmail.com with the room you're in, the command you typed and what happened. Please leave out passwords and other login details, and keep answers out of public channels.
+
+Updated 5 December 2026 for the Tempest calibration. Every run is dealt afresh, so this guide names no worlds or settings. If a command or response differs on the server you're playing, include it when you report the issue.
